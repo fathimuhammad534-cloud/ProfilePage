@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Human Benchmark — Profile</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.10.0/dist/tabler-icons.min.css" />
+  <link rel="stylesheet" href="profile.css" />
+</head>
+<body>
+
+<div class="app">
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <div class="logo">
+      <div class="logo-dot"></div>
+      Human Benchmark
+    </div>
+
+    <span class="nav-label">Menu</span>
+    <a class="nav-item" href="#"><i class="ti ti-layout-dashboard"></i> Dashboard</a>
+    <a class="nav-item active" href="#"><i class="ti ti-user"></i> Profile</a>
+    <a class="nav-item" href="#"><i class="ti ti-trophy"></i> Leaderboard</a>
+
+    <span class="nav-label">Tests</span>
+    <a class="nav-item" href="#"><i class="ti ti-bolt"></i> Reaction time</a>
+    <a class="nav-item" href="#"><i class="ti ti-brain"></i> Memory</a>
+    <a class="nav-item" href="#"><i class="ti ti-keyboard"></i> Typing</a>
+    <a class="nav-item" href="#"><i class="ti ti-math"></i> Numbers</a>
+
+    <span class="nav-label">Account</span>
+    <a class="nav-item" href="#"><i class="ti ti-settings"></i> Settings</a>
+    <a class="nav-item" href="#"><i class="ti ti-logout"></i> Sign out</a>
+  </aside>
+
+  <!-- Main -->
+  <main class="main">
+
+    <div class="page-header">
+      <h1 class="page-title">My profile</h1>
+      <div class="header-actions">
+        <button class="btn btn-ghost"><i class="ti ti-share"></i> Share</button>
+        <button class="btn btn-primary"><i class="ti ti-player-play"></i> Take a test</button>
+      </div>
+    </div>
+
+    <!-- Hero -->
+    <div class="hero-card">
+      <div class="avatar">
+        AM
+        <div class="avatar-status"></div>
+      </div>
+      <div class="hero-info">
+        <div class="hero-name">Alex Morgan</div>
+        <div class="hero-meta">Member since Jan 2024 &nbsp;·&nbsp; 42 tests completed</div>
+        <div class="hero-badges">
+          <span class="badge badge-purple"><i class="ti ti-bolt"></i> Top 5% Reaction</span>
+          <span class="badge badge-teal"><i class="ti ti-brain"></i> Memory Pro</span>
+          <span class="badge badge-amber"><i class="ti ti-flame"></i> 7-day streak</span>
+        </div>
+      </div>
+      <div class="hero-rank">
+        <div class="rank-num">#1,204</div>
+        <div class="rank-label">global rank</div>
+      </div>
+    </div>
+
+    <!-- Overview stats -->
+    <div class="section-label">Overview</div>
+    <div class="stat-grid">
+      <div class="stat-card">
+        <div class="stat-label">Avg score</div>
+        <div class="stat-value">82</div>
+        <div class="stat-up"><i class="ti ti-trending-up" style="font-size:13px;"></i> +4 this week</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Best test</div>
+        <div class="stat-value">97</div>
+        <div class="stat-sub">Verbal memory</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Tests done</div>
+        <div class="stat-value">42</div>
+        <div class="stat-sub">all time</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Percentile</div>
+        <div class="stat-value">89th</div>
+        <div class="stat-sub">overall</div>
+      </div>
+    </div>
+
+    <!-- Skill breakdown + Radar -->
+    <div class="two-col">
+      <div class="card">
+        <div class="section-label" style="margin-bottom:16px;">Skill breakdown</div>
+
+        <div class="skill-row">
+          <div class="skill-icon" style="background:var(--purple-dim);">
+            <i class="ti ti-bolt" style="color:var(--purple);"></i>
+          </div>
+          <div class="skill-info">
+            <div class="skill-name">Reaction time</div>
+            <div class="skill-score">213 ms &nbsp;·&nbsp; top 5%</div>
+            <div class="bar-wrap"><div class="bar-fill" style="width:95%;background:var(--purple);"></div></div>
+          </div>
+        </div>
+
+        <div class="skill-row">
+          <div class="skill-icon" style="background:var(--teal-dim);">
+            <i class="ti ti-brain" style="color:var(--teal);"></i>
+          </div>
+          <div class="skill-info">
+            <div class="skill-name">Verbal memory</div>
+            <div class="skill-score">97 score &nbsp;·&nbsp; top 3%</div>
+            <div class="bar-wrap"><div class="bar-fill" style="width:97%;background:var(--teal);"></div></div>
+          </div>
+        </div>
+
+        <div class="skill-row">
+          <div class="skill-icon" style="background:var(--amber-dim);">
+            <i class="ti ti-eye" style="color:var(--amber);"></i>
+          </div>
+          <div class="skill-info">
+            <div class="skill-name">Visual memory</div>
+            <div class="skill-score">14 lvl &nbsp;·&nbsp; top 18%</div>
+            <div class="bar-wrap"><div class="bar-fill" style="width:72%;background:var(--amber);"></div></div>
+          </div>
+        </div>
+
+        <div class="skill-row">
+          <div class="skill-icon" style="background:var(--blue-dim);">
+            <i class="ti ti-math" style="color:var(--blue);"></i>
+          </div>
+          <div class="skill-info">
+            <div class="skill-name">Number memory</div>
+            <div class="skill-score">11 digits &nbsp;·&nbsp; top 10%</div>
+            <div class="bar-wrap"><div class="bar-fill" style="width:88%;background:var(--blue);"></div></div>
+          </div>
+        </div>
+
+        <div class="skill-row">
+          <div class="skill-icon" style="background:var(--red-dim);">
+            <i class="ti ti-keyboard" style="color:var(--red);"></i>
+          </div>
+          <div class="skill-info">
+            <div class="skill-name">Typing speed</div>
+            <div class="skill-score">94 WPM &nbsp;·&nbsp; top 22%</div>
+            <div class="bar-wrap"><div class="bar-fill" style="width:68%;background:var(--red);"></div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="section-label" style="margin-bottom:14px;">Cognitive radar</div>
+        <div class="radar-wrap">
+          <svg viewBox="0 0 200 200" width="186" height="186" xmlns="http://www.w3.org/2000/svg">
+            <g transform="translate(100,100)">
+              <polygon points="0,-70 66,-22 41,57 -41,57 -66,-22" fill="none" stroke="rgba(255,255,255,0.07)" stroke-width="1"/>
+              <polygon points="0,-49 46,-15 29,40 -29,40 -46,-15" fill="none" stroke="rgba(255,255,255,0.07)" stroke-width="1"/>
+              <polygon points="0,-28 26,-9 16,23 -16,23 -26,-9" fill="none" stroke="rgba(255,255,255,0.07)" stroke-width="1"/>
+              <line x1="0" y1="-70" x2="0" y2="0" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
+              <line x1="66" y1="-22" x2="0" y2="0" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
+              <line x1="41" y1="57" x2="0" y2="0" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
+              <line x1="-41" y1="57" x2="0" y2="0" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
+              <line x1="-66" y1="-22" x2="0" y2="0" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
+              <polygon points="0,-66 61,-15 25,46 -33,51 -60,-14"
+                fill="rgba(124,111,247,0.18)"
+                stroke="#7c6ff7"
+                stroke-width="1.5"
+                stroke-linejoin="round"/>
+              <circle cx="0" cy="-66" r="3" fill="#7c6ff7"/>
+              <circle cx="61" cy="-15" r="3" fill="#7c6ff7"/>
+              <circle cx="25" cy="46" r="3" fill="#7c6ff7"/>
+              <circle cx="-33" cy="51" r="3" fill="#7c6ff7"/>
+              <circle cx="-60" cy="-14" r="3" fill="#7c6ff7"/>
+              <text x="0" y="-78" text-anchor="middle" font-size="10" font-family="Inter,sans-serif" fill="#71717a">Reaction</text>
+              <text x="77" y="-16" text-anchor="start" font-size="10" font-family="Inter,sans-serif" fill="#71717a">Verbal</text>
+              <text x="45" y="70" text-anchor="middle" font-size="10" font-family="Inter,sans-serif" fill="#71717a">Visual</text>
+              <text x="-45" y="70" text-anchor="middle" font-size="10" font-family="Inter,sans-serif" fill="#71717a">Number</text>
+              <text x="-77" y="-16" text-anchor="end" font-size="10" font-family="Inter,sans-serif" fill="#71717a">Typing</text>
+            </g>
+          </svg>
+        </div>
+      </div>
+    </div>
+
+    <!-- Recent activity + Goals -->
+    <div class="two-col">
+      <div class="card">
+        <div class="section-label" style="margin-bottom:12px;">Recent activity</div>
+        <div class="activity-row">
+          <div class="act-left">
+            <div class="act-dot" style="background:var(--purple);"></div>
+            <div>
+              <div class="act-name">Reaction time</div>
+              <div class="act-time">2 hours ago</div>
+            </div>
+          </div>
+          <div class="act-score">213 ms</div>
+        </div>
+        <div class="activity-row">
+          <div class="act-left">
+            <div class="act-dot" style="background:var(--teal);"></div>
+            <div>
+              <div class="act-name">Verbal memory</div>
+              <div class="act-time">Yesterday</div>
+            </div>
+          </div>
+          <div class="act-score">97</div>
+        </div>
+        <div class="activity-row">
+          <div class="act-left">
+            <div class="act-dot" style="background:var(--blue);"></div>
+            <div>
+              <div class="act-name">Number memory</div>
+              <div class="act-time">2 days ago</div>
+            </div>
+          </div>
+          <div class="act-score">11 digits</div>
+        </div>
+        <div class="activity-row">
+          <div class="act-left">
+            <div class="act-dot" style="background:var(--red);"></div>
+            <div>
+              <div class="act-name">Typing speed</div>
+              <div class="act-time">3 days ago</div>
+            </div>
+          </div>
+          <div class="act-score">94 wpm</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="section-label" style="margin-bottom:14px;">Goals & progress</div>
+        <div class="progress-row">
+          <div class="prog-header">
+            <span class="prog-name">Sub-200ms reaction</span>
+            <span class="prog-pct">83%</span>
+          </div>
+          <div class="prog-bar"><div class="prog-fill" style="width:83%;background:var(--purple);"></div></div>
+        </div>
+        <div class="progress-row">
+          <div class="prog-header">
+            <span class="prog-name">Top 1% verbal</span>
+            <span class="prog-pct">71%</span>
+          </div>
+          <div class="prog-bar"><div class="prog-fill" style="width:71%;background:var(--teal);"></div></div>
+        </div>
+        <div class="progress-row">
+          <div class="prog-header">
+            <span class="prog-name">100+ WPM typing</span>
+            <span class="prog-pct">94%</span>
+          </div>
+          <div class="prog-bar"><div class="prog-fill" style="width:94%;background:var(--red);"></div></div>
+        </div>
+        <div class="progress-row">
+          <div class="prog-header">
+            <span class="prog-name">30-day streak</span>
+            <span class="prog-pct">23%</span>
+          </div>
+          <div class="prog-bar"><div class="prog-fill" style="width:23%;background:var(--amber);"></div></div>
+        </div>
+      </div>
+    </div>
+
+  </main>
+</div>
+
+</body>
+</html>
